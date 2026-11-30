@@ -249,3 +249,157 @@ Class - 2
 
         
 
+Class - 3
+===========
+
+    -> Infrastructure 
+
+        -> Say We Have An Ecommerce Application (https://www.myntra.com/)
+        which requires Infrastructure To Setup 
+
+            -> Servers 
+
+            -> Storage 
+
+            -> Networking 
+
+            -> Databases 
+
+            -> Security 
+
+            -> etc 
+
+        -> NOTE: Above Components Are Not Applications, But Required For 
+        Setting Up Any Application 
+
+            -> Servers 
+                +
+            -> Storage 
+                +
+            -> Networking           --->  My Ecommerce Application(https://www.myntra.com/)
+                +
+            -> Databases 
+                +
+            -> Security 
+                +
+            -> etc 
+
+        -> NOTE: Combination Of Above Components Is My Application 
+        
+        
+        -> Now We Want To Setup Myntra Application On Cloud (AWS)
+        i.e We Need Infrastructure From AWS 
+
+            -> Servers          -   AWS EC2 Service 
+
+            -> Storage          -   AWS S3 Service 
+
+            -> Networking       -   AWS VPC Service 
+
+            -> Databases        -   AWS RDS Service 
+
+            -> Security         -   AWS IAM Service
+
+            -> etc              -   AWS etc Services 
+
+        -> NOTE: Above Cloud Components Are Not Applications, But Required 
+        For Setting Up Applications 
+
+            -> AWS EC2 Service 
+                    +
+            -> AWS S3 Service 
+                    +
+            -> AWS VPC Service      --->    My Ecommerce Application(https://www.myntra.com/)
+                    +
+            -> AWS RDS Service 
+                    +
+            -> AWS IAM Service 
+                    + 
+            -> AWS etc Service 
+
+        
+        -> NOTE: Now Combination Of Above Cloud Services Is My Application 
+
+
+        -> NOTE: Real World Application Using AWS Cloud Infrastructure
+            https://media.licdn.com/dms/image/v2/D4D12AQFI8sqvP4xFFQ/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1700537758681?e=2147483647&v=beta&t=zE97TFGw5FQJEjUksqx7SohNsqqV57-IYQ_pj7K2M2U     
+
+
+    -> GOAL 1: To Learn About Individual AWS Services i.e 
+    AWS EC2 Service, AWS S3 Service, AWS VPC Service etc 
+
+    -> GOAL 2: Combine Multiple Services To Build Solution(Application)
+    AWS EC2 Service + AWS S3 Service + AWS VPC Service == My Application On Cloud 
+
+    -> GOAL 3: Once Application Is Powered By AWS Services, 
+    The Application Should Have Following Characteristics 
+
+        -> Four Pillars Of Cloud 
+
+            -> High Availability
+
+            -> Fault Tolerance 
+
+            -> Scalability 
+
+            -> Security 
+
+
+    -> Cloud Terminology 
+
+        -> High Availability
+
+            -> High Availability In AWS Ensures Your Applications 
+            Are Continuously Accessible and Operational (24 X 7)
+
+            -> https://drive.google.com/file/d/16O-aDK-g_CCJpWoyvho79f_H2SUplCT2/view - NO High Availability
+
+            -> https://gmail.com - Highly Available 
+
+
+        -> Fault Tolerance 
+
+            -> Fault Tolerance In AWS Refers To Ability Of A System To 
+            Continue Operating Without Any Interruption In The Event of Failures
+
+            -> Fault Tolerance Is Associated With "Self Healing"
+
+                -> https://assets.enterprisestorageforum.com/uploads/2021/02/understanding-fault-tolerance-securing-your-system_6019c7b9d29a4.png 
+
+            -> NOTE: Just Like A Power Generator, Will Be Active When We Lose Power 
+
+                -> A Building Without Power Generator, it's Not Fault Tolerant 
+
+                -> A Building Power Generator, Is Fault Tolerant 
+
+            -> NOTE: Any Fault Tolerant System, Is Indirectly An 
+            Highly Available System 
+
+
+        -> Scalability 
+
+            -> Scalability In AWS Refers To, Ability Of A System To Handle 
+            Increasing / Decreasing Workloads and Accommodate According 
+            To Growing Demands 
+
+                -> Increasing Hardware Resources, When More Demand - Scaling Up 
+
+                -> Decreasing Hardware Resources, When Less Demand - Scaling Down 
+
+                -> Horizontal Scaling Vs Vertical Scaling 
+
+
+        -> Security 
+
+            -> Security In AWS Refers To, Measures Taken To Protect 
+            Cloud Resources and Applications From Unauthorized Access 
+
+                -> Account Level Security
+
+                -> Application Level Security
+
+            
+         
+
+
+
