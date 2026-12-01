@@ -399,7 +399,97 @@ Class - 3
                 -> Application Level Security
 
             
-         
+
+Class - 4
+===========         
+
+    -> AWS Global Infrastructure 
+
+        -> AWS global infrastructure is the most secure, reliable, and extensive cloud, 
+        providing diverse infrastructure solutions for running your applications.
+
+        -> https://aws.amazon.com/about-aws/global-infrastructure/
+
+        -> The AWS Cloud spans "124 Availability Zones" within "39 Geographic Regions", 
+        with announced plans for "7 more Availability Zones" and "2 more AWS Regions" 
+        in the Kingdom of Saudi Arabia, and Chile.
+
+        -> In Term Of AWS, Infrastructure Is Made Of 
+
+            -> Geographic Regions (Regions)
+
+            -> Availability Zones 
+
+        -> NOTE: AWS Provides It's Infrastructure For Customers Using 
+        Regions and Availability Zones i.e Servers, Storage, Networking etc 
+        Are Present In Regions and Availability Zones 
 
 
+        -> Region 
 
+            -> In AWS Region Is A Geographical Location 
+
+            -> Each Region Has Multiple Availability Zones 
+
+            -> Choosing a region close to your users minimizes network delay
+
+                -> https://cdn.britannica.com/96/212396-050-1FC95D3E/world-map-with-country-borders.jpg
+
+            
+            -> Compliance: Keep data inside specific geographic borders to meet legal rules.
+
+            -> Cost: Prices for services can change depending on the region.
+
+            -> New features or specific instance types may launch in certain regions first.
+
+
+        -> Availability Zones 
+
+            -> An AWS Availability Zone (AZ) is one or more discrete data centers with 
+            redundant power, cooling, and networking within an AWS Region.
+
+            -> Every region has at least three physically separate and isolated 
+            data center groups to ensure high availability.
+
+            -> Each AZ is physically separated by a meaningful distance (up to 100 km) 
+            to prevent localized disasters from affecting multiple zones, 
+            yet they are interconnected via high-bandwidth, low-latency private 
+            fiber-optic networks.
+
+            -> https://www.researchgate.net/profile/Ivan_Beres/publication/360541079/figure/fig1/AS:1154856056291328@1652350548135/AWS-Regions-and-Availability-Zones-Scott-nd.ppm
+
+
+        -> Edge Locations 
+
+            -> To Understand Edge Locations, We Need To KNow About CDN - Content Delivery Network.
+
+            -> CDN - A Content Delivery Network (CDN) is a geographically distributed 
+            group of servers that speeds up internet content delivery by 
+            caching assets closer to users. 
+            By reducing the physical distance data must travel, CDNs minimize latency.
+
+                -> https://www.muvi.com/wp-content/uploads/2017/07/CDN_Muvi.png
+
+            -> An AWS Edge Location is a data center in the AWS global network
+            to store cached content (images, videos, pdf etc) and 
+            process requests closer to end-users, drastically reducing latency by 
+            serving data from the nearest point rather than a distant location.
+
+            -> Cache popular content (like images, videos, and static files) for 
+            fast delivery and power services like Amazon CloudFront, 
+            Route 53, and AWS Global Accelerator.
+
+
+    -> Setup AWS Free Account 
+
+        -> You Need 
+
+            -> Email ID 
+            -> Mobile Number 
+            -> CARD / UPI 
+            -> PAN CARD / AADHAR ID 
+
+            
+
+
+        
