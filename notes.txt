@@ -550,3 +550,27 @@ Class - 5
 
             -> An Internet Gateway must be attached to a VPC if the resources inside 
             the VPC need to connect to resources via the open internet.
+
+
+Class - 6
+===========
+
+    -> Firewalls 
+
+        -> Network Access Control List (NACL)
+
+            -> Virtual Firewall that controls Traffic At Subnet Level 
+
+        -> Security Groups (SG)
+
+            -> Virtual Firewall that controls Traffic At Instance Level 
+
+
+    -> VPC Workflow 
+
+        -> "To enable access to or from the internet to an instance(server) in a VPC subnet, 
+        you must attach an Internet gateway to your VPC, 
+        ensure that your subnet route table points to the Internet gateway and 
+        ensure that instance has a public IP address, 
+        and ensure that your network access control list and security group rules 
+        allow the relevant traffic to your instance" -- AWS
