@@ -574,3 +574,9 @@ Class - 6
         ensure that instance has a public IP address, 
         and ensure that your network access control list and security group rules 
         allow the relevant traffic to your instance" -- AWS
+
+
+Class - 7
+===========
+
+    -> VPC Testing With All Components
