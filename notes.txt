@@ -669,3 +669,104 @@ Class - 8
             28 - Result = 32 - 28 i.e 4 - No Of Devices / IP Address = 2 ^ 4 = 16
 
         -> NOTE: AWS Recommends To Create VPC CIDR with Maximum Size i.e /16 for future 
+
+
+Class - 9
+===========
+
+    -> Test HRMS VPC By Create Web Server, App Server and Database Server 
+
+        -> Everything Works As Expected 
+
+        -> Time - 1 Hour To Complete HRMS Requirement 
+
+
+        -> Now We Have New Requirement From Another Customer To Create VPC For LMS Application 
+
+            -> Time - 1 Hour To Complete LMS Requirement 
+
+        
+        -> Now We Have New Requirement From Another Customer To Create VPC For CRM Application 
+
+            -> Time - 1 Hour To Complete CRM Requirement 
+
+
+        -> Can We Be More Efficient In Terms Of Infrastructure Setup ?? 
+
+            -> Time - 1 Hour To Complete HRMS Requirement (GUI) (Beginner)
+
+            -> Time - 1 Hour To Complete LMS Requirement (GUI) (Beginner)
+
+            -> Time - 1 Hour To Complete CRM Requirement (GUI) (Beginner)
+
+        
+        -> Can We Be More Efficient In Terms Of Infrastructure Setup ?? 
+
+            -> Yes, Using Command Line Interface (CLI) (Intermediate)
+
+        
+        -> First Time Using CLI To Complete HRMS Requirement - 1 Hour 
+
+        -> Second Time Using CLI To Complete LMS Requirement - 15 mins 
+
+        -> Third Time Using CLI To Complete CRM Requirement - 15 mins 
+
+
+        -> NOTE: You are working on Three Different Requirements - GUI - 3 Hours Of Time 
+
+        -> NOTE: You are working on Three Different Requirements - CLI - 1.5 Hours Of Time 
+
+
+    
+    -> AWS CLI (Command Line Interface)
+
+        -> The AWS Command Line Interface (AWS CLI) is a 
+        unified tool to manage your AWS services Using Commands.
+
+        -> AWS Commands Reference 
+
+            -> https://docs.aws.amazon.com/cli/latest/
+
+    
+    -> Creating CRM Infrastructure Using AWS CLI 
+
+            -> aws ec2 create-vpc --cidr-block 10.0.0.0/16
+            -> aws ec2 create-tags --resources vpc-0709ff3308e19540e --tags Key=Name,Value=crm
+            -> aws ec2 create-subnet --vpc-id vpc-0709ff3308e19540e --cidr-block 10.0.0.0/21
+            -> aws ec2 create-tags --resources subnet-02424af9c7b9c720e --tags Key=Name,Value=crm-web-subnet
+            -> aws ec2 modify-subnet-attribute --subnet-id subnet-02424af9c7b9c720e --map-public-ip-on-launch
+            -> aws ec2 create-subnet --vpc-id vpc-0709ff3308e19540e --cidr-block 10.0.8.0/22
+            -> aws ec2 create-tags --resources subnet-0288e77d575e5fc61 --tags Key=Name,Value=crm-app-subnet
+            -> aws ec2 modify-subnet-attribute --subnet-id subnet-0288e77d575e5fc61 --map-public-ip-on-launch
+            -> aws ec2 create-subnet --vpc-id vpc-0709ff3308e19540e --cidr-block 10.0.12.0/23
+            -> aws ec2 create-tags --resources subnet-0a0fbb33918be48c9 --tags Key=Name,Value=crm-db-subnet
+            -> aws ec2 create-internet-gateway 
+            -> aws ec2 create-tags --resources igw-0bd6cb317ce4e80f8 --tags Key=Name,Value=crm-internet-gateway
+            -> aws ec2 attach-internet-gateway --internet-gateway-id igw-0bd6cb317ce4e80f8 --vpc-id vpc-0709ff3308e19540e
+            -> aws ec2 create-tags --resources rtb-043ebe6a18da72272 --tags Key=Name,Value=crm-db-rt
+            -> aws ec2 associate-route-table --route-table-id rtb-043ebe6a18da72272 --subnet-id subnet-0a0fbb33918be48c9
+            -> aws ec2 create-route-table --vpc-id vpc-0709ff3308e19540e
+            -> aws ec2 create-tags --resources rtb-067a80b0f805a5ded --tags Key=Name,Value=crm-web-app-rt
+            -> aws ec2 create-route --route-table-id rtb-067a80b0f805a5ded --destination-cidr-block 0.0.0.0/0 --gateway-id igw-0bd6cb317ce4e80f8
+            -> aws ec2 associate-route-table --route-table-id rtb-067a80b0f805a5ded --subnet-id subnet-02424af9c7b9c720e
+            -> aws ec2 associate-route-table --route-table-id rtb-067a80b0f805a5ded --subnet-id subnet-0288e77d575e5fc61
+            -> aws ec2 create-tags --resources acl-0958f327b5945abf0 --tags Key=Name,Value=crm-nacl 
+            -> aws ec2 create-security-group --group-name "crm-web-sg" --description "Security group for web servers" --vpc-id "vpc-0709ff3308e19540e"
+            -> aws ec2 authorize-security-group-ingress --group-id "sg-0bd426fe4ac6e14f4" --protocol tcp --port 50222 --cidr "0.0.0.0/0"
+            -> aws ec2 authorize-security-group-ingress --group-id "sg-0bd426fe4ac6e14f4" --protocol tcp --port 80 --cidr "0.0.0.0/0"
+            -> aws ec2 authorize-security-group-ingress --group-id "sg-0bd426fe4ac6e14f4" --protocol tcp --port 443 --cidr "0.0.0.0/0"
+            -> aws ec2 create-security-group --group-name "crm-app-sg" --description "Security group for app servers" --vpc-id "vpc-0709ff3308e19540e"
+            -> aws ec2 authorize-security-group-ingress --group-id "sg-0c7d87ffb068d6ba0" --protocol tcp --port 50223 --cidr "0.0.0.0/0"
+            -> aws ec2 authorize-security-group-ingress --group-id "sg-0c7d87ffb068d6ba0" --protocol tcp --port 9090 --cidr "0.0.0.0/0"
+            -> aws ec2 create-security-group --group-name "crm-db-sg" --description "Security group for db servers" --vpc-id "vpc-0709ff3308e19540e"
+            -> aws ec2 authorize-security-group-ingress --group-id "sg-0aa8adaaafa531e0e" --protocol tcp --port 22 --cidr "10.0.0.0/21"
+            -> aws ec2 authorize-security-group-ingress --group-id "sg-0aa8adaaafa531e0e" --protocol tcp --port 3306 --cidr "10.0.8.0/22"
+
+
+
+
+
+
+
+
+
