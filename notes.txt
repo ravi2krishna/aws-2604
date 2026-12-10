@@ -764,9 +764,82 @@ Class - 9
 
 
 
+Class - 10
+===========
+
+    -> Infrastructure As Code - IaC 
+
+        -> Infrastructure as code is the process of managing and provisioning 
+        computer data centers through machine-readable definition files [CODE].
 
 
+        -> NOTE: Can We Be More Efficient In Managing Cloud Resources ?? 
+
+            -> Earlier We Create HRMS VPC Using Geographical User Interface (GUI) (Beginner) 
+
+                -> 1 Hour To Complete 
+
+            -> Now We Create CRM VPC Using Geographical User Interface (GUI) (Beginner) 
+
+                -> 1 Hour To Complete 
+            
+            -> Next We Want To Create LMS VPC Using Geographical User Interface (GUI) (Beginner) 
+
+                -> 1 Hour To Complete 
+
+            -> Total Work Time is 3 Hours in Geographical User Interface (GUI) (Beginner) 
+
+        
+        
+        -> NOTE: We Can Also Setup Infrastructure Using Command Line Interface (CLI) (Intermediate) 
+
+            -> Earlier We Create HRMS VPC Using Command Line Interface (CLI) (Intermediate) 
+
+                -> First Time - 1 Hour To Complete 
+
+            -> Now We Create CRM VPC Using Command Line Interface (CLI) (Intermediate) 
+
+                -> Second Time - 15 Mins To Complete 
+
+            -> Next We Want To Create LMS VPC Using Command Line Interface (CLI) (Intermediate) 
+
+                -> 15 Mins To Complete 
+
+            -> Total Work Time is 1.5 Hours in Command Line Interface (CLI) (Intermediate) 
 
 
+        
+        -> NOTE: We Can Also Setup Infrastructure Using Code (Scripts) (Pro) 
 
+            -> Earlier We Create HRMS VPC Using Code 
 
+                -> First Time - 1 Hour To Complete 
+
+            -> Now We Create CRM VPC Using Code (Scripts) (Pro) 
+
+                -> Second Time - 5 Mins To Complete 
+
+            -> Next We Want To Create LMS VPC Using Code
+
+                -> 5 Mins To Complete 
+
+            -> Total Work Time is 1.10 Hours in Code 
+
+        -> Initially Starts With GUI - Beginner 
+
+            -> Later With CLI - Intermediate 
+
+                -> Final With Code - Professional (DevOps Engineer)
+
+        -> AWS Cloud Formation 
+
+            -> AWS CloudFormation is an Infrastructure as Code (IaC) service 
+            that automates the provisioning and management of AWS resources.  
+
+            -> By defining resources in JSON or YAML templates, 
+            you can safely model, test, and deploy identical infrastructure stacks 
+            across multiple AWS accounts and regions.
+
+    -> Cloud Formation Template 
+
+        -> https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/template-formats.html 
