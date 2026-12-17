@@ -1094,3 +1094,68 @@ Class - 14
             -> IAM Policies  
 
             -> IAM Roles 
+
+
+Class - 15
+===========
+
+    -> AWS IAM
+
+        -> AWS Identity and Access Management is a service that 
+        helps you securely control access to AWS Resources. 
+
+        -> Root User 
+
+            -> User that is created when we Sign up With AWS Account
+            (email that you provided when creating AWS Account)
+
+            -> Root User Has FULL Rights to your AWS Account
+            (No Restrictions)
+
+        -> IAM User 
+
+            -> User that is created by Root User, 
+            which has varying degree of access (read/write) 
+            to your AWS Account.
+
+            -> Out Of Box, IAM Users Have No Permissions
+            To Any Part Of Your Account. 
+
+            -> NOTE: Based On Requirements, You will Add 
+            Appropriate Permissions 
+
+        
+        -> IAM User Access Ways 
+
+            -> Management Console Access 
+
+                -> Based On Humans (Like Developer, Tester, Admin, Manager etc)
+                you will be using Browser.
+
+            -> Programmatic Access 
+
+                -> Based On Softwares(Kubernetes) / Tools (AWS CLI) / API's etc 
+                Non Human Based 
+
+
+        
+        -> IAM Policies 
+
+            -> IAM Policy is an entity, when attached to and Identity(User)
+            it Defines Their Permissions. 
+
+            -> A policy is an object in AWS that defines permissions.
+
+        
+        -> IAM User Groups 
+
+        -> A user group is a collection of IAM users. 
+
+        -> Grouping users makes it easier to assign and manage 
+        permission policies collectively rather than individually.
+
+    
+    -> IAM Roles     
+
+        -> Temporary, permission-based credentials that can be assumed by 
+        trusted entities like AWS services, EC2 instances
